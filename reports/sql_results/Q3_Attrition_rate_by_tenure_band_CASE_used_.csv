@@ -1,0 +1,5 @@
+TenureBand,employees,employees_left,attrition_rate_pct
+0-2 yrs,402,108,26.87
+2-5 yrs,384,44,11.46
+5-10 yrs,399,45,11.28
+10+ yrs,315,33,10.48

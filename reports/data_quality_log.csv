@@ -1,0 +1,17 @@
+issue,rule_applied,rows_affected
+Duplicate employees (dim_employee),Keep first row per EmployeeID; removed copies saved to reports/,20
+Inconsistent text (Gender),"Trim spaces, ignore case, map M/F to Male/Female",40
+Missing values (Gender),Fill blank Gender with 'Unknown' (row kept),15
+Invalid values (Age outside 18-65),Replace with median of valid ages,10
+Duplicate employees (fact_employment),Keep first row per EmployeeID; removed copies saved to reports/,20
+Inconsistent text (OverTime),"Trim spaces, ignore case, map Y/N/yes/no to Yes/No",40
+Inconsistent text (Attrition),"Trim spaces, ignore case, map Y/N/yes/no to Yes/No",30
+Invalid values (ExitDate before HireDate),Set ExitDate blank (unknown); Attrition stays Yes,8
+Invalid values (Salary zero or negative),Replace with median salary of the same department,8
+Outliers (Salary above 250000),Replace with median salary of the same department,6
+Missing values (TenureYears),Recalculate from HireDate and ExitDate (or snapshot date),30
+Missing TenureYears that could not be calculated,Fill with department median tenure,0
+Missing values (JobSatisfaction),Fill with median score,25
+Invalid values (YearsSincePromotion > tenure),Cap at whole years of tenure,0
+Orphan rows (EmployeeID not in dim_employee),Check only; no rows dropped,0
+Orphan rows (DepartmentID not in departments),Check only; no rows dropped,0

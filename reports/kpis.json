@@ -1,0 +1,33 @@
+{
+  "total_employees": 1500,
+  "employees_left": 230,
+  "attrition_rate_pct": 15.33,
+  "avg_tenure_years": 6.08,
+  "avg_monthly_salary_inr": 49062.0,
+  "avg_salary_leavers_inr": 45670.0,
+  "avg_salary_stayers_inr": 49676.0,
+  "highest_attrition_department": "Sales",
+  "attrition_rate_by_department_pct": {
+    "Finance": 14.08,
+    "HR": 14.41,
+    "IT": 16.6,
+    "Marketing": 14.29,
+    "R&D": 13.36,
+    "Sales": 17.99
+  },
+  "attrition_rate_by_tenure_band_pct": {
+    "0-2 yrs": 26.87,
+    "10+ yrs": 10.48,
+    "2-5 yrs": 11.46,
+    "5-10 yrs": 11.28
+  },
+  "attrition_rate_by_salary_band_pct": {
+    "High": 11.37,
+    "Low": 26.21,
+    "Medium": 13.86
+  },
+  "attrition_rate_by_overtime_pct": {
+    "No": 13.22,
+    "Yes": 20.66
+  }
+}

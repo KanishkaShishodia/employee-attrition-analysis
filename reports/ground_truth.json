@@ -1,0 +1,13 @@
+{
+  "total_employees": 1500,
+  "attrition_count": 230,
+  "attrition_rate_pct": 15.33,
+  "attrition_rate_by_department_pct": {
+    "Sales": 17.99,
+    "R&D": 13.36,
+    "HR": 14.41,
+    "Finance": 14.08,
+    "IT": 16.6,
+    "Marketing": 14.29
+  }
+}

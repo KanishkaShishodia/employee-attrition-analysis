@@ -1,0 +1,7 @@
+DepartmentName,employees,employees_left,attrition_rate_pct
+Sales,389,70,17.99
+IT,235,39,16.6
+HR,118,17,14.41
+Marketing,182,26,14.29
+Finance,142,20,14.08
+R&D,434,58,13.36
