@@ -1,3 +1,5 @@
+Demo video: https://drive.google.com/file/d/1dGsZY161IB9Vz4obs3HV0Z0i4wm2w4EE/view?usp=drivesdk
+
 # Employee Attrition Analysis
 
 A data analytics project that finds **who leaves a company and why**. It uses a synthetic HR dataset (1,500 employees), cleans it with Python, stores it in a SQLite star schema, and shows the results in a Jupyter notebook, a Streamlit app, an Excel workbook and a Power BI dashboard.
